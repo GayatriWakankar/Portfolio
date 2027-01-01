@@ -1,0 +1,92 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/inter/index.css';
+
+@theme {
+  --font-sans: 'Inter Variable', 'Segoe UI', system-ui, sans-serif;
+  --font-serif: Georgia, 'Times New Roman', serif;
+  --font-mono: ui-monospace, 'Cascadia Mono', Consolas, Menlo, monospace;
+
+  --color-night: #0a0a0a;
+  --color-panel: #22154f;
+  --color-edge: #3a2c86;
+  --color-body: #d6d3e3;
+  --color-muted: #b1abca;
+  --color-teal: #5eead4;
+  --color-peach: #fdba74;
+  --color-mark: #0d9f94;
+
+  --animate-ring: ring 28s linear infinite;
+  --animate-ring-back: ring 22s linear infinite reverse;
+  --animate-marquee: marquee 38s linear infinite;
+
+  @keyframes ring {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes marquee {
+    to {
+      transform: translateX(-50%);
+    }
+  }
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    scroll-behavior: smooth;
+    scroll-padding-top: 4.5rem;
+    background: var(--color-night);
+  }
+
+  body {
+    @apply font-sans text-base text-body antialiased;
+    overflow-x: clip;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    outline: 3px solid var(--color-teal);
+    outline-offset: 3px;
+  }
+
+  button,
+  summary {
+    cursor: pointer;
+  }
+}
+
+/* Page gutter that also respects notches in landscape. */
+@utility gutter {
+  padding-left: max(1.25rem, 5vw, env(safe-area-inset-left));
+  padding-right: max(1.25rem, 5vw, env(safe-area-inset-right));
+}
+
+@utility wrap {
+  @apply mx-auto w-full max-w-[1200px];
+}
+
+@utility panel {
+  @apply rounded-xl border-2 border-edge bg-linear-to-br from-[#1c1a45] to-[#2b105f];
+}
+
+@utility tag {
+  @apply rounded-full bg-linear-to-r from-[#7e22ce] to-[#be185d] px-3 py-1 text-[0.8125rem] font-semibold text-white;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation: none !important;
+  }
+}
