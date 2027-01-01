@@ -40,9 +40,9 @@ export default function Education() {
                   >
                     <dl className="grid gap-x-8 gap-y-5 px-5 pb-6 pt-1 sm:grid-cols-2 sm:px-7">
                       {[
-                        ['Degree', e.degree],
-                        ['College', `${e.school}, ${e.place}`],
-                        ['Duration', e.dates],
+                        [e.degreeLabel ?? 'Degree', e.degree],
+                        [e.schoolLabel ?? 'College', `${e.school}, ${e.place}`],
+                        [e.dates.includes('–') ? 'Duration' : 'Passing year', e.dates],
                         [e.scoreLabel, e.score],
                       ].map(([k, v]) => (
                         <div key={k}>

@@ -1,5 +1,6 @@
 import { motion } from 'motion/react'
 import { project } from '../data'
+import HrDashboard from './HrDashboard'
 import Report from './Report'
 import Reveal from './Reveal'
 import Section from './Section'
@@ -18,6 +19,7 @@ const tone = ['bg-[#0f3f52]', 'bg-[#0d7a80]', 'bg-[#5fd0c5]', 'bg-[#fdba74]']
 export default function Projects() {
   return (
     <Section id="projects" title="Projects" tone="cool">
+      <HrDashboard />
       <Reveal>
         <article className="panel grid overflow-hidden lg:grid-cols-[minmax(0,1fr)_minmax(0,1.6fr)]">
           <figure className="flex flex-col justify-center bg-[#0b2636] p-6 sm:p-9">

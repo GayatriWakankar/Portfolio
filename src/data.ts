@@ -143,6 +143,28 @@ export const education = [
     score: '76.74%',
     scoreLabel: 'Percentage',
   },
+  {
+    title: 'HSC (Class XII)',
+    degreeLabel: 'Course',
+    degree: 'Higher Secondary Certificate (HSC)',
+    schoolLabel: 'School and college',
+    school: 'Lonar Central Public School and College',
+    place: 'Lonar, Maharashtra',
+    dates: 'February 2020',
+    score: '81.24%',
+    scoreLabel: 'Percentage',
+  },
+  {
+    title: 'SSC (Class X)',
+    degreeLabel: 'Course',
+    degree: 'Secondary School Certificate (SSC)',
+    schoolLabel: 'School',
+    school: 'Madyamik Vidyala Deonandra',
+    place: 'Pathri, Maharashtra',
+    dates: 'March 2018',
+    score: '76%',
+    scoreLabel: 'Percentage',
+  },
 ]
 
 export const certifications = [
@@ -188,4 +210,15 @@ DIVIDE (
         [Headcount]
     )
 )`,
+}
+
+export const dashboardProject = {
+  title: 'HR Analytics Dashboard',
+  stack: ['Power BI', 'Python', 'SQL'],
+  points: [
+    'Created a three-page interactive Power BI dashboard: HR overview, attrition analysis, and salary and experience.',
+    'Tracked headcount, attrition count and rate, average age, monthly income, years at company and job satisfaction.',
+    'Analysed attrition by job role, age group, overtime, job satisfaction, education, salary slab and years at company.',
+    'Compared average income and attrition across job roles and departments, with department and gender filters.',
+  ],
 }
